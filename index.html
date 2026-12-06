@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+<meta name="theme-color" content="#070914">
+<title>100 Ways To Say Sorry</title>
+<meta name="description" content="A radial wheel of one hundred apologies, one reveal at a time.">
+<meta property="og:title" content="100 Ways To Say Sorry">
+<meta property="og:description" content="A radial wheel of one hundred apologies, one reveal at a time.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070914'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23dbaf66' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='11' fill='none' stroke='%23f2e6d6' stroke-width='1.5'/%3E%3C/svg%3E">
+<link rel="preload" as="audio" href="media/barsaat.mp3" type="audio/mpeg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="scene">
+  <div class="photo" id="photo" role="img" aria-label="Two hands reaching toward each other under a golden evening sky"></div>
+  <div class="veil"></div>
+  <div class="grain"></div>
+
+  <canvas id="wheel" aria-hidden="true"></canvas>
+
+  <button class="sound is-off" id="soundBtn" type="button" aria-label="Play music" aria-pressed="false">
+    <svg class="ico ico-off" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M4 15V9h3.2L12 5v14l-4.8-4H4z"/>
+      <path class="slash" d="M16.5 9.5l5 5M21.5 9.5l-5 5"/>
+    </svg>
+    <svg class="ico ico-on" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M4 15V9h3.2L12 5v14l-4.8-4H4z"/>
+      <path class="wave" d="M15.5 8.4a5 5 0 010 7.2"/>
+      <path class="wave" d="M18.2 6a8.6 8.6 0 010 12"/>
+    </svg>
+  </button>
+
+  <div class="start" id="start">
+    <div class="start-inner">
+      <p class="kicker">one hundred little ways</p>
+      <h1>to say<br><em>sorry</em></h1>
+      <button class="begin" id="beginBtn" type="button">
+        <span class="begin-ring"></span>
+        <span class="begin-tri"></span>
+      </button>
+      <p class="hint">tap to begin <span class="dot">·</span> with music</p>
+    </div>
+  </div>
+</div>
+
+<audio id="song" src="media/barsaat.mp3" loop preload="auto" playsinline></audio>
+
+<noscript><p class="noscript">Please enable JavaScript to see the wheel.</p></noscript>
+
+<script src="js/app.js"></script>
+</body>
+</html>
