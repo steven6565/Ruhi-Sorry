@@ -145,6 +145,7 @@
     titleFont   = clamp(R0 * 0.052, compact ? 6.8 : 6.4, 9.5);
     counterFont = clamp(R0 * 0.055, 6.6, 10);
 
+    const prev = spokes;
     spokes = PHRASES.map((text, i) => {
       ctx.font = `500 ${FONT}px ${SANS}`;
       const w = ctx.measureText(text).width;
@@ -154,7 +155,7 @@
         text,
         th: Math.PI / 2 - (TAU * i) / N,
         color: palette(i / (N - 1)),
-        born: -1,
+        born: prev[i] ? prev[i].born : -1,
         f
       };
     });
