@@ -1,5 +1,7 @@
 # 100 Ways To Say Sorry · Ruhi-Sorry
 
+**Live:** https://ruhi-sorry.vercel.app · **Mirror:** https://steven6565.github.io/Ruhi-Sorry/
+
 A full-screen, looping apology wheel — the original Python `turtle` sketch, rebuilt for the web.
 
 One hundred apologies travel outward from the centre while a gold arc fills around the rim.
