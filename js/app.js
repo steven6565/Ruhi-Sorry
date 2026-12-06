@@ -52,7 +52,7 @@
     "You can trust me again", "Give me another chance", "I'm ready to talk",
     "I'm sorry, and I mean it", "I'm sorry from my heart",
     "Forgive me when you can", "I'm grateful for you",
-    "I love you, and I'm sorry", "Can we start over?", "I'm sorry. Always."
+    "I love you, and I'm sorry", "Can we start over?", "I'm sorry. Ruhi I Love u Always ."
   ];
 
   const N = PHRASES.length;
